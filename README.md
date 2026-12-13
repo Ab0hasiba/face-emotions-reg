@@ -1,10 +1,10 @@
-# 🎭 Face Recognition + Expression Detection
+# Face Recognition + Expression Detection
 
 A real-time desktop application that performs **face identity recognition** and **facial expression detection** simultaneously using deep learning. Built with a dual-model architecture — MobileNetV2 for identity and MobileNetV2 + CBAM attention for emotion — delivered through an interactive Tkinter GUI with live webcam feed.
 
 ---
 
-## ✨ Features
+## Features
 
 - **Real-Time Face Detection** — Haar Cascade-based detection running on every webcam frame
 - **Identity Recognition** — Register users via webcam, train a MobileNetV2 classifier, and recognize faces in real time
@@ -14,7 +14,7 @@ A real-time desktop application that performs **face identity recognition** and 
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### Identity Recognition Pipeline
 
@@ -52,7 +52,7 @@ Features (1280×7×7) → Channel Attention (squeeze-excite style) → Spatial A
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 face-rego-main/
@@ -85,7 +85,7 @@ face-rego-main/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -135,15 +135,15 @@ python main.py
 
 ---
 
-## 🎮 Usage
+## Usage
 
 The GUI provides three main actions:
 
 | Button | Action |
 |---|---|
-| **📷 Register User** | Prompts for a name, then collects 50 face images from the webcam |
-| **🧠 Train Identity** | Trains the MobileNetV2 identity model on all registered users |
-| **▶ Start Recognition** | Begins real-time identity + expression recognition |
+| **Register User** | Prompts for a name, then collects 50 face images from the webcam |
+| **Train Identity** | Trains the MobileNetV2 identity model on all registered users |
+| **Start Recognition** | Begins real-time identity + expression recognition |
 
 ### Workflow
 
@@ -155,18 +155,18 @@ The GUI provides three main actions:
 
 | Emotion | Box Color |
 |---|---|
-| 😊 Happy | 🟢 Green |
-| 😠 Angry | 🔴 Red |
-| 😨 Fear | 🟣 Purple |
-| 😢 Sad | 🔵 Blue |
-| 😲 Surprise | 🟡 Yellow |
-| 🤢 Disgust | 🟢 Dark Green |
-| 😐 Neutral | ⚪ Gray |
-| ❓ Unknown Identity | 🔴 Red |
+| Happy | Green |
+| Angry | Red |
+| Fear | Purple |
+| Sad | Blue |
+| Surprise | Yellow |
+| Disgust | Dark Green |
+| Neutral | Gray |
+| Unknown Identity | Red |
 
 ---
 
-## 📊 Evaluation
+## Evaluation
 
 To evaluate the expression model on the FER2013 test set:
 
@@ -181,7 +181,7 @@ This outputs:
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 Key parameters that can be adjusted:
 
@@ -195,7 +195,7 @@ Key parameters that can be adjusted:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -207,13 +207,13 @@ Key parameters that can be adjusted:
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational and research purposes.
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - **FER2013 Dataset** — [Kaggle](https://www.kaggle.com/datasets/msambare/fer2013)
 - **CBAM** — Woo et al., *"CBAM: Convolutional Block Attention Module"*, ECCV 2018 ([arXiv](https://arxiv.org/abs/1807.06521))
