@@ -18,5 +18,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-.png
-.jpg
+# Delete old data
+data/*
